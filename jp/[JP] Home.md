@@ -1,3 +1,5 @@
+# ホーム
+
 BambooTracker wikiへようこそ！  
 このwikiではBambooTrackerの動作や使い方について説明していきます。
 
