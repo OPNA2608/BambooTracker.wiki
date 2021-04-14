@@ -1,4 +1,4 @@
-# Home
+# Home | ホーム
 
-- [[English|[EN] Home]]
-- [[日本語|[JP] Home]]
+- [[English|[EN] Start]]
+- [[日本語|[JP] Start]]
