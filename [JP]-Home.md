@@ -5,8 +5,6 @@ BambooTracker wikiへようこそ！
 
 BambooTracker wikiの編集は自由に行えます。
 
-- [[English wiki|Home]]
-
 ## サイトマップ
 ### About
 - [[BambooTrackerとは]]

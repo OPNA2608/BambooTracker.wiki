@@ -1,1 +1,1 @@
-[🌐](Home) | [🇺🇸]([EN]-Start) | [🇯🇵]([JP]-Start)
+[🌐](Home) | [🇺🇸]([EN]-Home) | [🇯🇵]([JP]-Home)
