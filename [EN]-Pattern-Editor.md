@@ -1,3 +1,5 @@
+# Pattern Editor
+
 In the pattern editor, you can edit the track pattern set in the order list. It is this editor that actually inputs notes.
 
 ![Pattern editor](./img/pattern_editor.png)
@@ -49,7 +51,7 @@ By default, echo buffer access is set by pressing `^`. Specifies the note-on acc
 Note-on itself by the echo buffer is also stored in the echo buffer. The data stored in the echo buffer is only note data, and the instrument, volume, and effect information are not retained.
 
 ### Instrument Column
-Specifies the number of the instrument that plays on that track. The instrument number is the number displayed in [[Instrument List]].
+Specifies the number of the instrument that plays on that track. The instrument number is the number displayed in [[Instrument List|[EN] Instrument List]].
 
 ### Volume Column
 Specify the volume of the track.  
@@ -64,7 +66,7 @@ The maximum volume of each sound source is as follows.
 
 ### Effect Column
 The effect column defines the effect that decorates the note. Up to four effects can be set simultaneously.  
-Refer to [[Pattern Effect List]] for effect types.
+Refer to [[Pattern Effect List|[EN] Pattern Effect List]] for effect types.
 
 ## Mute Track
 BambooTracker can change the mute state of the specified track.  

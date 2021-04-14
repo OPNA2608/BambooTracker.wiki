@@ -1,3 +1,5 @@
+# Settings Field
+
 This field edit module and song settings.
 
 ![Settings field](./img/settings_field.png)
@@ -8,7 +10,7 @@ You can make settings related to the performance of the currently open song.
 - **Tempo** - Specify the tempo of the song. Note that the tempo here is different from bpm and is simply a measure of speed. It can also be specified with the `0Fxx` effect.
 - **Speed** - Set the approximate number of ticks in one step. Depending on Tempo, this value may change at runtime. It can also be specified with the `0Fxx` effect.
 - **Pattern Size** - Sets the number of steps in the default pattern. The minimum value is 1 and the maximum value is 256.
-- **Groove** - Specify the groove number set in [[Groove Editor]]. When using grooves, all other performance speed settings are fixed. It can also be specified with the `0Oxx` effect.
+- **Groove** - Specify the groove number set in [[Groove Editor|[EN] Groove Editor]]. When using grooves, all other performance speed settings are fixed. It can also be specified with the `0Oxx` effect.
 
 ### Edit settings
 Configure simple settings related to pattern input.
@@ -23,7 +25,7 @@ Configure some module information settings. In order from the top:
 - Author
 - Copyright
 
-More detailed settings can be made in [[Module Properties]].
+More detailed settings can be made in [[Module Properties|[EN] Module Properties]].
 
 ### Oscilloscope
 The output waveform is drawn on the oscilloscope. The presence or absence of an oscilloscope can be changed in the environment settings.

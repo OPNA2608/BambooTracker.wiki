@@ -1,3 +1,5 @@
+# Groove Editor
+
 In the groove editor, you can add, delete, and edit grooves that change the playing speed of the pattern. The Groove Editor is opened from the menu bar Module→Groove Settings.
 
 ### Groove

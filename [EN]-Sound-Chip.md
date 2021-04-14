@@ -1,3 +1,5 @@
+# Sound Chip
+
 BambooTracker uses YM2608 (OPNA) sound source.
 YM2608 consists of:
 

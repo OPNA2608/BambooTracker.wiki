@@ -1,3 +1,5 @@
+# ファイル入出力
+
 ## モジュール
 BambooTrackerでは.btm (BambooTracker module file)の読み込み、書き出しに対応しています。
 
@@ -17,7 +19,7 @@ BambooTrackerでは.btm (BambooTracker module file)の読み込み、書き出�
 書き出しは.btiのみ可能です。
 
 ### ADPCMサンプルの読み込み
-[[ADPCMインストゥルメントエディター]]のサンプルプロパティにはADPCMサンプルの読み込み機能があります。  
+[[ADPCMインストゥルメントエディター|[JP] ADPCMインストゥルメントエディター]]のサンプルプロパティにはADPCMサンプルの読み込み機能があります。  
 この機能では16-bit モノラル 2k-55.5kHzの.wavファイルに対応しています。
 
 ## バンク

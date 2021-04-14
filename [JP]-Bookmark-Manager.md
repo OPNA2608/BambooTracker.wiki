@@ -1,3 +1,5 @@
+# ブックマークマネージャー
+
 ブックマークマネージャーでは、パターン中に設定するブックマークの追加、削除、編集を行います。ブックマークマネージャーはメニューバーのModule (モジュール) → Bookmark Manager (ブックマークマネージャー)で開きます。
 
 ![Bookmark manager](./img/bookmark_manager.png)

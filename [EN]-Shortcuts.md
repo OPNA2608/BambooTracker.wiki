@@ -1,4 +1,6 @@
-Please replace some keys with the following in macos:
+# Shortcuts
+
+Please replace some keys with the following in macOS:
 
 - Ctrl → command
 - Alt → option

@@ -1,3 +1,5 @@
+# Order List
+
 The order list located in the upper left of the main window displays the patterns played on each track in the song in chronological order.
 
 ![Order list](./img/order_list.png)

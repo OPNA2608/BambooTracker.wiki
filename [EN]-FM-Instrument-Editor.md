@@ -1,10 +1,12 @@
+# FM Instrument Editor
+
 The FM instrument editor is used to edit FM instrument settings.
 
 ---
 
 ## Envelope Property
 Sets the envelope that forms the FM tone.
-For the meaning of each envelope parameter, refer to [[Sound Chip]].
+For the meaning of each envelope parameter, refer to [[Sound Chip|[EN] Sound Chip]].
 
 The current algorithm is displayed in the upper right of the editor.
 
@@ -13,7 +15,7 @@ To use SSGEG for the envelope, check SSGEG and use the slider to select the outl
 
 Right-clicking on the envelope editor opens a context menu where you can copy or paste all envelope parameters or operator parameters.
 When pasting an envelope, it can be read from texts written in text format such as MML.
-Please refer to [[Configuration]] for the types of formats that can be imported and how to edit them.
+Please refer to [[Configuration|[EN] Configuration]] for the types of formats that can be imported and how to edit them.
 
 ![Envelope property](./img/fm_envelope.png)
 
@@ -34,7 +36,7 @@ In the AM operators group, set which operators are modulated by the set LFO.
 Right-clicking on the LFO editor opens a context menu that allows you to copy and paste LFO parameters.
 
 ## Operator Sequence Property
-In the operator sequence property, the sequence of each envelope parameter is set. Parameter selection can be set in Operator. For the sequence editor, see [[Instrument Editor]].
+In the operator sequence property, the sequence of each envelope parameter is set. Parameter selection can be set in Operator. For the sequence editor, see [[Instrument Editor|[EN] Instrument Editor]].
 
 ## Envelope Reset
 If the FM envelope is turned on immediately after the key is turned off, the rise of the envelope may change faster than specified by AR. This is because the envelope is not reset when the key is turned on, and is affected by the RR change after the previous key-off.  

@@ -1,3 +1,5 @@
+# Configuration
+
 In the environment settings, make settings related to tracker operation. The Preferences dialog is opened by clicking File→Configuration on the menu bar or clicking the icon on the toolbar.
 
 ## Geneal
@@ -146,11 +148,11 @@ The layer structure of each editor is shown below. Layer 1 is the lowest.
   - Background
 
 ### Font and size
-Specify the font and size of characters used in [[Pattern Editor]] and [[Order List]]. A monospaced font is recommended for each editor rows.
+Specify the font and size of characters used in [[Pattern Editor|[EN] Pattern Editor]] and [[Order List|[EN] Order List]]. A monospaced font is recommended for each editor rows.
 
 ## Formats
 ### FM Envelope Text
-You can edit the format (envelope set) specified when reading envelopes from text in [[FM Instrument Editor]]. By default, reading of envelope data in the following MML format is registered.
+You can edit the format (envelope set) specified when reading envelopes from text in [[FM Instrument Editor|[EN] FM Instrument Editor]]. By default, reading of envelope data in the following MML format is registered.
 
 <table>
   <thead><th>Type</th><th>Format</th><thead>

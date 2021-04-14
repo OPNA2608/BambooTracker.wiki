@@ -1,3 +1,5 @@
+# File I/O
+
 ## Module
 BambooTracker supports reading and exporting .btm (BambooTracker module file).
 
@@ -17,7 +19,7 @@ The FM envelope also supports reading plain text.
 Only .bti can be exported.
 
 ### Import ADPCM sample
-The sample properties of [[ADPCM Instrument Editor]] have a function to read ADPCM sample.  
+The sample properties of [[ADPCM Instrument Editor|[EN] ADPCM Instrument Editor]] have a function to read ADPCM sample.  
 This function supports 16-bit mono 2k-55.5kHz .wav files.
 
 ## Bank

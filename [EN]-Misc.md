@@ -1,3 +1,5 @@
+# Misc
+
 Some tips about other features and playback.
 
 ## Other Features

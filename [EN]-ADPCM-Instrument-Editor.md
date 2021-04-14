@@ -1,3 +1,5 @@
+# ADPCM Instrument Editor
+
 The ADPCM instrument editor is used to edit ADPCM instrument settings.  
 In ADPCM instrument editor, you can set envelope and pitch for one ADPCM sample.
 
@@ -9,7 +11,7 @@ In the sample view, you can switch operations from the toolbar.
 
 - **Clear** - Clear the loaded sample.
 - **Import** - Load a sample from a file. You can also import a sample by dragging and dropping a file into the editor.  
-  See [[File I/O]] for the types of files that can be read.
+  See [[File I/O|[EN] File I/O]] for the types of files that can be read.
 - **Resize** - Set the sample length.
 - **Zoom In/Out** - Enlarges or reduces the display range of the sample view.
 - **Grid View** - Shows the grid in the sample view.

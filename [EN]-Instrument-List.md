@@ -1,3 +1,5 @@
+# Instrument List
+
 The instrument list manages the instruments used in the module.
 
 In BambooTracker, there are 4 types of instruments, FM, SSG ADPCM and ADPCM drumkit (KIT), and this list manages them.  
@@ -36,6 +38,6 @@ You can operate the instrument list by right-clicking on the instrument list and
   - .ppc (PMD PPC file)
   - .pvi (FMP PVI file)
 - **Export To Bank File** - Create a bank with multiple instruments and save in .btb format.
-6. **Edit** - Opens the Instrument Editor. Open [[FM Instrument Editor]] for FM, [[SSG Instrument Editor]] for SSG, and [[ADPCM Instrument Editor]] for ADPCM.
+6. **Edit** - Opens the Instrument Editor. Open [[FM Instrument Editor|[EN] FM Instrument Editor]] for FM, [[SSG Instrument Editor|[EN] SSG Instrument Editor]] for SSG, and [[ADPCM Instrument Editor|[EN] ADPCM Instrument Editor]] for ADPCM.
 7. **Rename Instrument** - Edit the name of the instrument.
 - You can swap instruments by dragging and dropping one onto another instrument.

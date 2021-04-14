@@ -1,7 +1,9 @@
+# SSG Instrument Editor
+
 The SSG instrument editor is used to edit SSG instrument settings.
 
 ## Waveform Property
-Waveform properties set the waveform sequence. Please refer to [[Sound Chip]] for a detailed explanation of the waveform.
+Waveform properties set the waveform sequence. Please refer to [[Sound Chip|[EN] Sound Chip]] for a detailed explanation of the waveform.
 
 The sequence data column shows the following order from the bottom.
 
@@ -33,7 +35,7 @@ The volume change (envelope) is set in the envelope property.
 The sequence data column shows the following order from the bottom.
 
 - **0-15** - Use the software envelope. Specify the SSG volume change in a sequence with 15 as the maximum volume.
-- **HEnv 0-7** - Use hardware envelope. The numbers correspond to SSGEG numbers. Please refer to [[Sound Chip]] for SSGEG.
+- **HEnv 0-7** - Use hardware envelope. The numbers correspond to SSGEG numbers. Please refer to [[Sound Chip|[EN] Sound Chip]] for SSGEG.
 
 The frequency can be set in the hardware envelope. The frequency setting is registered by entering a sequence with either the Raw (register value) or Tone/Env ratio method selected in the Hardware envelope frequency groupbox.
 

@@ -1,3 +1,5 @@
+# Module Properties
+
 In the module information dialog, you can set the performance of the module and manage the songs in the module. The Module Information dialog is opened by clicking Module on the menu bar→Module Properties or clicking on the toolbar icon.
 
 ![Module properties](./img/module_properties.png)
@@ -7,7 +9,7 @@ Sets the frequency of the ticks of songs registered in this module.
 
 ### Mixer
 Set up the module-specific mixer.
-If not checked, the module mixer is not used and the mixer in [[Configuration]] is used.
+If not checked, the module mixer is not used and the mixer in [[Configuration|[EN] Configuration]] is used.
 The following mixers can be selected.
 
 | Mixer type               | FM level (dB)  | SSG level (dB) |

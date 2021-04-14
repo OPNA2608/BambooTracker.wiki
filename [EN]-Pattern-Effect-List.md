@@ -1,3 +1,5 @@
+# Pattern Effect List
+
 - [Effect List](#effect-list)
 - [Effect Details](#effect-details)
   - [Arpeggio](#arpeggio)
@@ -272,7 +274,7 @@ The count that delays execution must be less than the number of ticks per step.
   | F      | Set envelope shape to SSGEG Type 7      |
 
 Set hardware envelope.
-For the envelope shape types, check [[Sound Chip]].  
+For the envelope shape types, check [[Sound Chip|[EN] Sound Chip]].  
 Don't use this effect while using the buzzer effect.  
 This effect was added in v0.3.0.
 
